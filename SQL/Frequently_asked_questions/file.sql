@@ -7,11 +7,15 @@ select avg(marks) as avgMarks, student_ID from cte where rnk <= 3 group by stude
 
 -- 2. Write a SQL query to find the top 3 customers based on their total purchase amount.
 
-with cte as(
-select customer_ID, sum(amount) as total_purchase, rank() over (order by sum(amount) desc) as rnk
-from customers group by customer_ID
-)
-select customer_ID, total_purchase from cte where rnk <=3
+
+SELECT TOP 3 
+    customer_id,
+    customer_name,
+    SUM(amount) AS total_purchase
+FROM Purchases
+GROUP BY customer_id, customer_name
+ORDER BY SUM(amount) DESC;
+
 
 -- 3. Find departments where the average employee salary is greater than the company's overall average salary.
 select department , avg(salary) as avgSalary from employee group by department having avg(salary)>(select avg(salary) from employee) 
@@ -46,8 +50,6 @@ select *, rank() over (partition by department order by salary desc) as rnk from
 )
 select * from cte where rnk <=3
 
-
-
 --7. Find customers who made repeat purchases within 7 days of their previous purchase.
 with cte as(
 select customerID, purchase_Date, lag(purchase_date) over (partition by customer_ID order by purchase_date) as prev_purchase from customerd )
@@ -71,3 +73,39 @@ select flight_id, flight_Name from flights f left join bookings b on f.flight_ID
 --10. How would you find duplicate records in a table using SQL?
 select ID, count(*) as Num_count from employees group by ID having count(*)>1
 
+--11. Write a SQL query to remove duplicate records while retaining only one record.
+with cte as (
+select *, row_number() over (partition by ID order by ID) as rnk from employees
+)
+delete from cte where rnk >1
+
+--12. How would you remove duplicate records while retaining the latest record based on a timestamp or date column?
+with cte as (
+select *, row_number() over (partition by ID order by order_date desc) as rnk from employees
+)
+delete from cte where rnk >1
+
+--13. What is the difference between ROW_NUMBER(), RANK(), and DENSE_RANK()? Explain with a real-world example.
+row_number =  simple gives rank in order without skipping anything.
+Eg. find the best of 3 marks of the student, top 3 records only
+rank = It skipps the number which have same values 
+eg. top 3 employees having highest salary incuding ties, Ranking with gaps specifically required
+dense_rank = It does not skip the rank however it gives the same rank to the ID which have same value
+eg. 2nd highest salary, top 3 distinct employees having highest salary
+
+--14. How would you use window functions to find the top 3 employees by salary in each department?
+with cte as(
+select *, row_number() over (partition by department order by salary desc) as rnk from employees
+)
+select * from cte where rnk <=3
+
+--15. What are the different types of joins in SQL, and when would you use each one?
+There are mainly 4 types of joins:-
+Inner 
+left 
+right
+full join 
+
+there are two more joins which we sometimes use:- 
+self
+cross
