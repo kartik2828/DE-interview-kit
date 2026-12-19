@@ -1,6 +1,6 @@
----
 
 ## Day 1: Spark architecture, core concepts and partitioning
+---
 
 - [ ]  ★★ [DB · DE · ARP] Explain Spark architecture: driver, executors, cluster manager, DAG, stages and tasks. What happens step by step when you submit a job?
 - [ ]  ★ [DB · ARP] What is lazy evaluation? When is a transformation actually executed?
