@@ -48,4 +48,4 @@
 | **Delta CDF** | Track row-level changes in a Delta table |
 
 ---
-
+---
