@@ -6,41 +6,41 @@ A structured, 4-day SQL practice checklist covering core querying, window functi
 
 ## Core Warm-up Queries
 
-* \[x\] **Query 1:** Remove duplicate values from the employee table.
-* \[x\] **Query 2:** Find duplicate values in the employee table.
-* \[x\] **Query 3:** Find the highest-earning employee based on each position.
-* \[x\] **Query 4:** Get the top 3 highest-earning employees.
-* \[x\] **Query 5:** Get the top 3 lowest-earning employees.
-* \[x\] Find the top 3 highest-paid employees in each department.
-* \[x\] Find employees who joined in the last 6 months from today.
-* \[x\] Calculate the running total of salaries ordered by employee ID.
-* \[x\] Find departments with more than 5 employees.
-* \[x\] Remove duplicate records from a table without using `DISTINCT`.
-* \[x\] Find employees whose salary is higher than the average salary of their department.
-* \[x\] Find the numbers that are not present in a column (missing sequence).
-* \[x\] Create pairs of `A - B` with talking time, without any duplicates.
-* \[x\] Split a single record containing 3 comma-separated values into 3 separate rows (`CROSS APPLY STRING_SPLIT`).
+* \[x\] **1** Remove duplicate values from the employee table.
+* \[x\] **2** Find duplicate values in the employee table.
+* \[x\] **3** Find the highest-earning employee based on each position.
+* \[x\] **4** Get the top 3 highest-earning employees.
+* \[x\] **5** Get the top 3 lowest-earning employees.
+* \[x\] **6** Find the top 3 highest-paid employees in each department.
+* \[x\] **7** Find employees who joined in the last 6 months from today.
+* \[x\] **8** Calculate the running total of salaries ordered by employee ID.
+* \[x\] **9** Find departments with more than 5 employees.
+* \[x\] **10** Remove duplicate records from a table without using `DISTINCT`.
+* \[x\] **11** Find employees whose salary is higher than the average salary of their department.
+* \[x\] **12** Find the numbers that are not present in a column (missing sequence).
+* \[x\] **13** Create pairs of `A - B` with talking time, without any duplicates.
+* \[x\] **14** Split a single record containing 3 comma-separated values into 3 separate rows (`CROSS APPLY STRING_SPLIT`).
 
 ---
 
 ## Day 1: Joins, Duplicates, Top-N & Ranking
 
-* \[x\] **\[NTT-1\]** TableA and TableB each have 7 rows. Build data so that `INNER=7`, `LEFT=9`, `RIGHT=10`, `FULL=12`, and `CROSS=49`. Explain why.
-* \[x\] **\[PWC-4\]** List every join type and when to use it. Add semi join and anti join.
-* \[x\] **\[NTT-2\]** Get the first 3 characters of a string (`LEFT` or `SUBSTRING`). Also get the last 3.
-* \[x\] **\[NTT-3\] ★** Validate a PAN number: 5 uppercase letters, 4 digits, 1 uppercase letter, length 10.
-* \[x\] **\[SQL-1\]** Remove duplicate values from the employee table.
-* \[x\] **\[SQL-2\]** Find duplicate values in the employee table.
-* \[x\] **\[ACC-1\]** Detect duplicate records based on multiple columns.
-* \[x\] **\[AS-1\] ★** Remove duplicates while retaining one row per employee.
-* \[x\] **\[SQL-10\]** Remove duplicate records without using `DISTINCT`.
-* \[x\] **\[PWC-1\]** Find and remove duplicates efficiently on a very large table. Compare the `ROW_NUMBER` CTE delete with a self-join delete.
-* \[x\] **\[ARP-C Align/Mastercard\]** Remove duplicate records from a dataset.
-* \[x\] **\[SQL-3\]** Highest earning employee for each position.
-* \[x\] **\[ARP-C HTC\]** Highest salary in each department.
-* \[x\] **\[SQL-4\]** Top 3 highest earning employees.
-* \[x\] **\[SQL-5\]** Top 3 lowest earning employees.
-* \[x\] **\[NTT-4\]** Top 3 employees by salary with no duplicate ranking positions (`ROW_NUMBER`).
+* \[x\] **15** **\[NTT-1\]** TableA and TableB each have 7 rows. Build data so that `INNER=7`, `LEFT=9`, `RIGHT=10`, `FULL=12`, and `CROSS=49`. Explain why.
+* \[x\] **16** **\[PWC-4\]** List every join type and when to use it. Add semi join and anti join.
+* \[x\] **17** **\[NTT-2\]** Get the first 3 characters of a string (`LEFT` or `SUBSTRING`). Also get the last 3.
+* \[x\] **18** **\[NTT-3\] ★** Validate a PAN number: 5 uppercase letters, 4 digits, 1 uppercase letter, length 10.
+* \[x\] **19** **\[SQL-1\]** Remove duplicate values from the employee table.
+* \[x\] **20** **\[SQL-2\]** Find duplicate values in the employee table.
+* \[x\] **21** **\[ACC-1\]** Detect duplicate records based on multiple columns.
+* \[x\] **22** **\[AS-1\] ★** Remove duplicates while retaining one row per employee.
+* \[x\] **23** **\[SQL-10\]** Remove duplicate records without using `DISTINCT`.
+* \[x\] **24** **\[PWC-1\]** Find and remove duplicates efficiently on a very large table. Compare the `ROW_NUMBER` CTE delete with a self-join delete.
+* \[x\] **25** **\[ARP-C Align/Mastercard\]** Remove duplicate records from a dataset.
+* \[x\] **26** **\[SQL-3\]** Highest earning employee for each position.
+* \[x\] **27** **\[ARP-C HTC\]** Highest salary in each department.
+* \[x\] **28** **\[SQL-4\]** Top 3 highest earning employees.
+* \[x\] **29** **\[SQL-5\]** Top 3 lowest earning employees.
+* \[x\] **30** **\[NTT-4\]** Top 3 employees by salary with no duplicate ranking positions (`ROW_NUMBER`).
 * \[x\] **\[SQL-6\]** Top 3 highest-paid employees in each department.
 * \[x\] **\[AS-3\] ★** Top 2 or top 3 salaries department-wise, with ties handled (`DENSE_RANK`).
 * \[x\] **\[AS-9\]** Second-highest distinct salary. Return `NULL` if it does not exist.
